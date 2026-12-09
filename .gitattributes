@@ -1,0 +1,5 @@
+# 改行コードの決まり（2026-12-09 ぱぱの指示で統一）: 全部LF、.bat/.cmdだけCRLF
+# Git for Windows の autocrlf=true より、こちらが優先される
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
