@@ -1,2 +1,19 @@
 node_modules
 dist
+
+# 鍵・合言葉（GitHubに上げない・2026-12-24 セキュリティ点検で追加）
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+*oauth.keys.json
+*client_secret*
+*credentials*.json
+.fal_key
+id_rsa*
+id_ed25519*
